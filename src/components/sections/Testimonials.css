@@ -1,0 +1,211 @@
+.testimonials { padding: var(--section-gap) 0; }
+
+.testimonials-header {
+  max-width: 580px;
+  margin-bottom: 48px;
+}
+
+.testimonials-title {
+  font-size: clamp(28px, 3.5vw, 48px);
+  color: #fff;
+}
+
+/* Main card */
+.testimonials-main {
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+
+.testimonial-active {
+  padding: 40px 44px;
+  margin-bottom: 24px;
+  background: linear-gradient(145deg, rgba(26,37,64,0.8), rgba(17,25,39,0.9));
+  border-color: rgba(99,102,241,0.2);
+}
+
+.testimonial-rating {
+  font-size: 18px;
+  color: var(--amber);
+  margin-bottom: 20px;
+  letter-spacing: 3px;
+}
+
+.testimonial-quote {
+  font-size: clamp(15px, 1.5vw, 18px);
+  color: rgba(226,232,240,0.85);
+  line-height: 1.8;
+  font-style: normal;
+  margin-bottom: 20px;
+  quotes: none;
+  position: relative;
+}
+
+.testimonial-quote::before {
+  content: '"';
+  position: absolute;
+  top: -20px; left: -10px;
+  font-size: 80px;
+  color: var(--indigo);
+  opacity: 0.2;
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.testimonial-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 28px;
+}
+
+.t-tag {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 4px 12px;
+  border-radius: 100px;
+  background: var(--indigo-dim);
+  border: 1px solid rgba(99,102,241,0.3);
+  color: #a5b4fc;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.author-avatar {
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--indigo), var(--cyan));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.author-name {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 2px;
+}
+
+.author-meta {
+  font-size: 12px;
+  color: rgba(226,232,240,0.5);
+  font-family: var(--font-mono);
+}
+
+/* Nav */
+.testimonial-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.t-dots { display: flex; gap: 8px; }
+
+.t-dot {
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--border-hover);
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s;
+  padding: 0;
+}
+
+.t-dot.active {
+  background: var(--cyan);
+  width: 24px;
+  border-radius: 4px;
+  box-shadow: 0 0 8px rgba(0,229,255,0.4);
+}
+
+.t-buttons { display: flex; gap: 8px; }
+
+.t-btn {
+  width: 40px; height: 40px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: rgba(226,232,240,0.7);
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.t-btn:hover {
+  background: var(--surface-2);
+  border-color: var(--border-hover);
+  color: #fff;
+}
+
+/* Thumbs */
+.testimonial-thumbs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  max-width: 760px;
+  margin: 32px auto 0;
+}
+
+.thumb-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  flex: 1;
+  min-width: 180px;
+}
+
+.thumb-card:hover, .thumb-card.active {
+  border-color: rgba(99,102,241,0.3);
+  background: var(--surface-2);
+}
+
+.thumb-card.active { border-color: var(--indigo); }
+
+.thumb-avatar {
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--indigo), var(--cyan));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.thumb-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: rgba(226,232,240,0.9);
+  margin-bottom: 2px;
+}
+
+.thumb-company {
+  font-size: 11px;
+  color: rgba(226,232,240,0.4);
+  font-family: var(--font-mono);
+}
+
+@media (max-width: 640px) {
+  .testimonial-active { padding: 28px 24px; }
+  .testimonial-thumbs { display: none; }
+}

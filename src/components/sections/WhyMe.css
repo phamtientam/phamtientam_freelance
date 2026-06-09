@@ -1,0 +1,88 @@
+.whyme { padding: var(--section-gap) 0; }
+
+.whyme-header {
+  max-width: 600px;
+  margin-bottom: 52px;
+}
+
+.whyme-title {
+  font-size: clamp(28px, 3.5vw, 48px);
+  color: #fff;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 2px;
+  background: var(--border);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+
+.why-card {
+  display: flex;
+  gap: 20px;
+  padding: 28px 28px;
+  background: var(--ink);
+  transition: background 0.3s;
+  cursor: default;
+}
+
+.why-card:hover { background: var(--surface); }
+
+.why-icon {
+  font-size: 26px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.why-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.why-desc {
+  font-size: 13px;
+  color: rgba(226,232,240,0.55);
+  line-height: 1.75;
+}
+
+/* CTA box */
+.why-cta-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  padding: 40px 48px;
+  flex-wrap: wrap;
+  background: linear-gradient(135deg, rgba(99,102,241,0.12) 0%, rgba(0,229,255,0.06) 100%);
+  border-color: rgba(99,102,241,0.25);
+}
+
+.cta-box-title {
+  font-size: clamp(18px, 2vw, 26px);
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.cta-box-sub {
+  font-size: 14px;
+  color: rgba(226,232,240,0.6);
+  line-height: 1.6;
+  max-width: 420px;
+}
+
+.cta-box-actions {
+  display: flex;
+  gap: 12px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+  .why-cta-box { padding: 28px 24px; }
+  .why-grid { grid-template-columns: 1fr; }
+}
