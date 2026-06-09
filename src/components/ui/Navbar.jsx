@@ -14,11 +14,10 @@ const navLinks = [
 export default function Navbar() {
   const navRef = useRef(null)
   const [scrolled, setScrolled] = useState(false)
-  const [menuOpen, setMenuOpen] = useState(false)
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.from('.nav-logo', { opacity: 0, x: -20, duration: 0.8, ease: 'power3.out', delay: 0.2 })
+      gsap.from('.nav-logo', { opacity: 1, x: -20, duration: 0.8, ease: 'power3.out', delay: 0.2 })
       gsap.from('.nav-link', { opacity: 0, y: -10, duration: 0.6, stagger: 0.08, ease: 'power3.out', delay: 0.4 })
       gsap.from('.nav-cta', { opacity: 0, scale: 0.9, duration: 0.6, ease: 'back.out(1.7)', delay: 0.9 })
     }, navRef)
@@ -41,29 +40,20 @@ export default function Navbar() {
           <span className="logo-bracket">]</span>
         </a>
 
-        <div className={`nav-links ${menuOpen ? 'open' : ''}`}>
+        {/* <div className="nav-links">
           {navLinks.map(link => (
             <a
               key={link.href}
               href={link.href}
               className="nav-link"
-              onClick={() => setMenuOpen(false)}
             >
               {link.label}
             </a>
           ))}
-          <a href="#contact" className="nav-cta" onClick={() => setMenuOpen(false)}>
+          <a href="#contact" className="nav-cta">
             Liên hệ ngay
-          </a>
-        </div>
-
-        <button
-          className={`hamburger ${menuOpen ? 'open' : ''}`}
-          onClick={() => setMenuOpen(!menuOpen)}
-          aria-label="Toggle menu"
-        >
-          <span /><span /><span />
-        </button>
+          </a> */}
+        {/* </div> */}
       </div>
     </nav>
   )

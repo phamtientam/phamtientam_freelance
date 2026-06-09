@@ -53,8 +53,11 @@ export default function About() {
         .fromTo('.avatar-ring-2', { scale: 0, opacity: 0 }, { scale: 1, opacity: 0.5, ease: 'back.out(2)', duration: 0.5 }, 0.55)
         .fromTo('.avatar-ring-3', { scale: 0, opacity: 0 }, { scale: 1, opacity: 0.25, ease: 'back.out(2)', duration: 0.5 }, 0.7)
         .fromTo('.avatar-status-badge', { y: 30, opacity: 0, scale: 0.7 }, { y: 0, opacity: 1, scale: 1, ease: 'back.out(2)', duration: 0.5 }, 0.85)
-        .fromTo('.avatar-floating-tag', { opacity: 0, x: (i) => i === 0 ? -40 : 40, scale: 0.8 }, { opacity: 1, x: 0, scale: 1, stagger: 0.1, ease: 'power3.out', duration: 0.4 }, 0.9)
-
+        // .fromTo('.avatar-floating-tag', { opacity: 0, x: (i) => i === 0 ? -40 : 40, scale: 0.8 }, { opacity: 1, x: 0, scale: 1, stagger: 0.1, ease: 'power3.out', duration: 0.4 }, 0.9)
+       gsap.fromTo('.avatar-floating-tag',
+  { x: (i) => i === 0 ? -40 : 40, scale: 0.8, opacity: 1 },  // thêm opacity: 1
+  { x: 0, scale: 1, opacity: 1, stagger: 0.1, ease: 'power3.out', duration: 0.6, delay: 0.3 }
+)
       // ── Left content: staggered reveal ───────────────────
       gsap.fromTo('.reveal-item',
         { opacity: 0, y: 50 },

@@ -8,16 +8,16 @@ export default function Hero() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      const tl = gsap.timeline({ delay: 0.2 })
+      const tl = gsap.timeline({ delay: 1.2 })
 
       // Background grid fade
-      tl.from('.hero-grid', { opacity: 0, duration: 2 }, 0)
+      tl.from('.hero-grid', { opacity: 0, duration: 2.4 }, 0)
 
       // Orbs entrance
-      tl.from('.hero-orb', { scale: 0, opacity: 0, duration: 2.5, stagger: 0.4, ease: 'power4.out' }, 0)
+      tl.from('.hero-orb', { scale: 0, opacity: 0, duration: 3, stagger: 0.45, ease: 'power4.out' }, 0)
 
       // Badge
-      tl.from('.hero-badge', { opacity: 0, y: 24, scale: 0.9, duration: 0.7, ease: 'back.out(2)' }, 0.5)
+      tl.from('.hero-badge', { opacity: 0, y: 24, scale: 0.9, duration: 0.9, ease: 'back.out(2)' }, 0.6)
 
       // Headline words — perspective flip
       tl.from('.hero-headline .word', {
@@ -25,38 +25,38 @@ export default function Hero() {
         y: 80,
         rotateX: -45,
         transformOrigin: 'top center',
-        duration: 0.9,
-        stagger: 0.055,
+        duration: 1.1,
+        stagger: 0.07,
         ease: 'power4.out',
-      }, 0.9)
+      }, 1.1)
 
       // Sub lines
       tl.from('.hero-sub .sub-line', {
         opacity: 0,
         y: 30,
-        duration: 0.65,
-        stagger: 0.1,
+        duration: 0.9,
+        stagger: 0.14,
         ease: 'power3.out',
-      }, 1.6)
+      }, 1.9)
 
       // CTAs
       tl.from('.hero-cta-group .btn', {
         opacity: 0,
         y: 24,
         scale: 0.88,
-        duration: 0.6,
-        stagger: 0.14,
+        duration: 0.8,
+        stagger: 0.16,
         ease: 'back.out(1.8)',
-      }, 1.95)
+      }, 2.4)
 
       // Stats: cascade from left
       tl.from('.hero-stat', {
         opacity: 0,
         x: -30,
-        duration: 0.5,
-        stagger: 0.1,
+        duration: 0.7,
+        stagger: 0.12,
         ease: 'power3.out',
-      }, 2.25)
+      }, 2.9)
 
       // Floating animations
       gsap.to('.hero-orb-1', { y: -35, x: 20, duration: 7, repeat: -1, yoyo: true, ease: 'sine.inOut' })
